@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ui-ux-galerie-types-frontend.stephengosinary.workers.dev/sitemap.xml
+Sitemap: https://10-ui-ux-frontend.netlify.app/sitemap.xml
