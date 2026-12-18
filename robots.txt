@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ui-ux-galerie-types-frontend.stephengosinary.workers.dev/sitemap.xml
